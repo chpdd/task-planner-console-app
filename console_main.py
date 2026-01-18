@@ -1,23 +1,25 @@
-from task_planner import Planner
-
 import datetime as dt
-import os
+from pathlib import Path
+
+from task_planner import settings, Planner
+
+import utils
 
 if __name__ == "__main__":
-    tasks_file_name = os.path.join("data_files", "tasks8.txt")
-    days_file_name = os.path.join("data_files", "days8.txt")
+    tasks_file_name = Path(__file__).parent / "datafiles" / "tasks8.txt"
+    days_file_name = Path(__file__).parent / "datafiles" / "days8.txt"
 
-    default_task_work_hours = 2
-    default_day_work_hours = 4
-
+    # default_task_work_hours = 2
+    # default_day_work_hours = 4
+    settings.dflt_day_work_hours = 4
+    settings.dflt_task_work_hours = 2
     start_date = dt.date(day=1, month=1, year=2025)
     # start_date = dt.date.today()
-    tasks = Planner.read_tasks_from_file(tasks_file_name, default_task_work_hours)
-    days = Planner.read_days_from_file(days_file_name, default_day_work_hours)
-    planner = Planner(tasks, days, start_date=start_date, dflt_day_work_hours=default_day_work_hours,
-                      dflt_task_work_hours=default_task_work_hours)
+    tasks = utils.read_tasks_from_file(tasks_file_name)
+    manual_days = utils.read_days_from_file(days_file_name)
+    planner = Planner(tasks=tasks, manual_days=manual_days, start_date=start_date)
 
-    print(planner.tasks_str_table_rus(planner.tasks, "Таблица задач"))
+    print(utils.tasks_str_table_rus(planner.tasks, "Таблица задач"))
     allocation_types = [
         (Planner.importance_allocation, "Распределение по важности"),
         (Planner.interest_allocation, "Распределение по интересу"),
@@ -36,9 +38,9 @@ if __name__ == "__main__":
     k = int(k) - 1
     allocation_types[k][0](planner)
 
-
     result_file_name = "planner_result.txt"
     print()
-    print(planner.failed_tasks_str_table_rus())
-    print(planner.calendar_str_tables_rus(), end="")
-    planner.write_result_to_file(result_file_name, allocation_types[k][1])
+    print(utils.failed_tasks_str_table_rus(planner.failed_tasks))
+    print(utils.calendar_str_tables_rus(planner.calendar), end="")
+    utils.write_result_to_file(planner.tasks, planner.failed_tasks, planner.calendar, file_name=result_file_name,
+                               allocation_type=allocation_types[k][1])

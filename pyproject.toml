@@ -1,0 +1,20 @@
+[project]
+name = "task-planner-console-app"
+version = "0.6.0"
+description = ""
+authors = [
+    {name = "chpdd",email = "chupilko.dd@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "tabulate (>=0.9.0,<0.10.0)",
+    "task-planner @ git+https://github.com/chpdd/task-planner.git"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

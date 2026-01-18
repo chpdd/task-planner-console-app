@@ -1,0 +1,11 @@
+Подготовиться к экзу по числакам, deadline=16.01.2025, interest=2, work_hours=30, importance=10
+Подготовиться к экзу по бд, deadline=26.01.2025, interest=4, work_hours=10, importance=9
+Подготовиться к экзу по функану, deadline=20.01.2025, interest=1, work_hours=30, importance=10
+Сделать курсовую, deadline=01.02.2025, interest=9, work_hours=10, importance=10
+Изменить резюме, interest=4, work_hours=2, importance=5
+Сделать соцсеть DjПодготовиться к экзу по числакам, deadline=16.01.2025, interest=2, work_hours=30, importance=10
+Подготовиться к экзу по бд, deadline=26.01.2025, interest=4, work_hours=10, importance=9
+Подготовиться к экзу по функану, deadline=20.01.2025, interest=1, work_hours=30, importance=10
+Сделать курсовую, deadline=01.02.2025, interest=9, work_hours=10, importance=10
+Изменить резюме, interest=4, work_hours=2, importance=5
+Сделать соцсеть Django REST, interest=8, work_hours=30, interest=8, importance=5

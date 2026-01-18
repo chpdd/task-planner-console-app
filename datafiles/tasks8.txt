@@ -1,0 +1,8 @@
+Подготовиться к парам, deadline=06.01.2025, interest=3, work_hours=2, importance=8
+Дописать сайт, interest=9, work_hours=6, importance=7
+Изменить резюме, interest=4, work_hours=2, importance=5
+Подготовить домашнее задание, deadline=09.01.2025, interest=4, work_hours=2, importance=9
+Изучить новую технологию, interest=10, work_hours=8, importance=6
+Помочь другу с компьютером, deadline=04.01.2025, interest=3, work_hours=2, importance=5
+Выполнить задание в игре, deadline=04.01.2025, interest=9, work_hours=1, importance=2
+Убраться дома, deadline=05.01.2025, interest=1, work_hours=2, importance=6

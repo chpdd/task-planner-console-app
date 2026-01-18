@@ -1,0 +1,5 @@
+01.01.2025, work_hours = 0
+02.01.2025, work_hours = 0
+03.01.2025, work_hours = 2
+04.01.2025, work_hours = 8
+06.01.2025, work_hours = 8
